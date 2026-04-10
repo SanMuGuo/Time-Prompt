@@ -1,0 +1,1 @@
+The ILI dataset was collected weekly from January 1, 2002, to June 30, 2020, containing a total of 966 samples with seven indicators.

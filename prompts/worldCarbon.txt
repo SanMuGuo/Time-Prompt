@@ -1,0 +1,1 @@
+The worldCarbon dataset was collected daily from January 1, 2019 , to December 31, 2024 , containing 2,192 data points . It covers global carbon emissions across categories such as Domestic Aviation , Ground Transport , Industry , International Aviation , International Shipping , Power , Residential , and total carbon emissions .

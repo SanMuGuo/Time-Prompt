@@ -1,0 +1,1 @@
+The exchange_rate dataset was collected daily from January 1, 1990, to October 10, 2010, containing a total of 7,588 samples with eight exchange rate indicators.
